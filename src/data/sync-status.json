@@ -1,14 +1,14 @@
 {
-  "lastSynced": "2026-10-01T12:47:46.012Z",
-  "totalSyncedPublications": 53,
-  "removedStale": 0,
+  "lastSynced": "2026-12-02T01:44:58.130Z",
+  "totalSyncedPublications": 57,
+  "removedStale": 3,
   "perPerson": {
     "aditi-awasthi": {
       "name": "Aditi Awasthi",
       "authorId": "A5004049067",
-      "kept": 4,
+      "kept": 5,
       "filteredExcluded": 0,
-      "filteredAffiliation": 10,
+      "filteredAffiliation": 9,
       "filteredPostAlumni": 0,
       "extraAdded": 0,
       "coauthorRescued": 0,
@@ -30,13 +30,13 @@
     "baker": {
       "name": "Prof. Jonathan M. Baker",
       "authorId": "A5086527772",
-      "kept": 62,
+      "kept": 54,
       "filteredExcluded": 0,
-      "filteredAffiliation": 8,
+      "filteredAffiliation": 1,
       "filteredPostAlumni": 0,
       "extraAdded": 0,
       "coauthorRescued": 0,
-      "total": 70,
+      "total": 55,
       "skipped": false
     },
     "cordell-mazzetti": {
@@ -66,25 +66,25 @@
     "maxwell-poster": {
       "name": "Maxwell Poster",
       "authorId": "A5115840517",
-      "kept": 4,
+      "kept": 6,
       "filteredExcluded": 0,
       "filteredAffiliation": 0,
       "filteredPostAlumni": 0,
       "extraAdded": 0,
       "coauthorRescued": 0,
-      "total": 4,
+      "total": 6,
       "skipped": false
     },
     "sahil-khan": {
       "name": "Sahil Khan",
       "authorId": "A5128128161",
-      "kept": 5,
+      "kept": 6,
       "filteredExcluded": 0,
-      "filteredAffiliation": 0,
+      "filteredAffiliation": 1,
       "filteredPostAlumni": 0,
       "extraAdded": 0,
       "coauthorRescued": 0,
-      "total": 5,
+      "total": 7,
       "skipped": false
     },
     "sarvesh-raghuraman": {
@@ -102,13 +102,13 @@
     "sayam-sethi": {
       "name": "Sayam Sethi",
       "authorId": "A5107545439",
-      "kept": 7,
+      "kept": 11,
       "filteredExcluded": 0,
       "filteredAffiliation": 0,
       "filteredPostAlumni": 0,
       "extraAdded": 0,
       "coauthorRescued": 0,
-      "total": 7,
+      "total": 11,
       "skipped": false
     },
     "teddy": {
@@ -126,13 +126,13 @@
     "won-joon-yun": {
       "name": "Won Joon Yun",
       "authorId": "A5081315657",
-      "kept": 1,
-      "filteredExcluded": 2,
-      "filteredAffiliation": 80,
+      "kept": 2,
+      "filteredExcluded": 1,
+      "filteredAffiliation": 56,
       "filteredPostAlumni": 0,
       "extraAdded": 0,
       "coauthorRescued": 0,
-      "total": 83,
+      "total": 59,
       "skipped": false
     }
   }
